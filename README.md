@@ -1,4 +1,4 @@
-# Document Generator  (Excel data + Word template → .docx / .pdf)
+# Document Generator  (Excel data + Word template → .docx / .pdf) ::: 
 
 ## Setup
 1. Install Python 3.9+ (on Linux also: `sudo apt install python3-tk`)
