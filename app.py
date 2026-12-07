@@ -1,5 +1,5 @@
 """
-app.py - Document Generator (Excel data + Word template  ->  .docx / .pdf)
+Document Generator (Excel data + Word template  ->  .docx / .pdf)
 
 Run:  python app.py
 """
